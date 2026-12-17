@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Assam Bank Holidays 2027
 X-WR-CALDESC:Days declared under the Negotiable Instruments Act\, plus the 
  1 April account closing. Source: GAD notification\, Government of Assam (e
- -file No. 221561/445). https://assam-holidays.example.com/
+ -file No. 221561/445). https://govt-holiday.vercel.app/
 X-WR-TIMEZONE:Asia/Kolkata
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
@@ -18,7 +18,7 @@ DTEND;VALUE=DATE:20270116
 SUMMARY:Magh Bihu (bank holiday)
 DESCRIPTION:Bank holiday (NI Act)\, Government of Assam 2027.\nAssamese cal
  endar: 30 Puh 1433\nNational calendar: 25 Pausha 1948 Saka\nSource: GAD no
- tification\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+ tification\, e-file No. 221561/445.\nhttps://govt-holiday.vercel.app/
 CATEGORIES:Bank holiday (NI Act)
 LOCATION:Assam\, India
 TRANSP:TRANSPARENT
@@ -31,7 +31,7 @@ DTEND;VALUE=DATE:20270127
 SUMMARY:Republic Day (bank holiday)
 DESCRIPTION:Bank holiday (NI Act)\, Government of Assam 2027.\nAssamese cal
  endar: 11 Magh 1433\nNational calendar: 6 Magha 1948 Saka\nSource: GAD not
- ification\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+ ification\, e-file No. 221561/445.\nhttps://govt-holiday.vercel.app/
 CATEGORIES:Bank holiday (NI Act)
 LOCATION:Assam\, India
 TRANSP:TRANSPARENT
@@ -44,8 +44,7 @@ DTEND;VALUE=DATE:20270311
 SUMMARY:Id-ul-Fitr (bank holiday)
 DESCRIPTION:Bank holiday (NI Act)\, Government of Assam 2027.\nAssamese cal
  endar: 25 Phagun 1433\nNational calendar: 19 Phalguna 1948 Saka\nSource: G
- AD notification\, e-file No. 221561/445.\nhttps://assam-holidays.example.c
- om/
+ AD notification\, e-file No. 221561/445.\nhttps://govt-holiday.vercel.app/
 CATEGORIES:Bank holiday (NI Act)
 LOCATION:Assam\, India
 TRANSP:TRANSPARENT
@@ -58,7 +57,7 @@ DTEND;VALUE=DATE:20270323
 SUMMARY:Dol Jatra (bank holiday)
 DESCRIPTION:Bank holiday (NI Act)\, Government of Assam 2027.\nAssamese cal
  endar: 7 Chot 1433\nNational calendar: 1 Chaitra 1949 Saka\nSource: GAD no
- tification\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+ tification\, e-file No. 221561/445.\nhttps://govt-holiday.vercel.app/
 CATEGORIES:Bank holiday (NI Act)
 LOCATION:Assam\, India
 TRANSP:TRANSPARENT
@@ -72,7 +71,7 @@ SUMMARY:Annual Closing of Bank Accounts (bank holiday)
 DESCRIPTION:Bank holiday (NI Act)\, Government of Assam 2027.\nNo public tr
  ansactions in nationalised banks.\nAssamese calendar: 17 Chot 1433\nNation
  al calendar: 11 Chaitra 1949 Saka\nSource: GAD notification\, e-file No. 2
- 21561/445.\nhttps://assam-holidays.example.com/
+ 21561/445.\nhttps://govt-holiday.vercel.app/
 CATEGORIES:Bank holiday (NI Act)
 LOCATION:Assam\, India
 TRANSP:TRANSPARENT
@@ -85,8 +84,8 @@ DTEND;VALUE=DATE:20270417
 SUMMARY:Bohag Bihu (bank holiday)
 DESCRIPTION:Bank holiday (NI Act)\, Government of Assam 2027.\nAssamese cal
  endar: 30 Chot 1433\nNational calendar: 24 Chaitra 1949 Saka\nSource: GAD 
- notification\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
- \n3 days\, 14 April 2027 to 16 April 2027.
+ notification\, e-file No. 221561/445.\nhttps://govt-holiday.vercel.app/\n3
+  days\, 14 April 2027 to 16 April 2027.
 CATEGORIES:Bank holiday (NI Act)
 LOCATION:Assam\, India
 TRANSP:TRANSPARENT
@@ -99,8 +98,7 @@ DTEND;VALUE=DATE:20270502
 SUMMARY:May Day (bank holiday)
 DESCRIPTION:Bank holiday (NI Act)\, Government of Assam 2027.\nAssamese cal
  endar: 17 Bohag 1434\nNational calendar: 11 Vaishakha 1949 Saka\nSource: G
- AD notification\, e-file No. 221561/445.\nhttps://assam-holidays.example.c
- om/
+ AD notification\, e-file No. 221561/445.\nhttps://govt-holiday.vercel.app/
 CATEGORIES:Bank holiday (NI Act)
 LOCATION:Assam\, India
 TRANSP:TRANSPARENT
@@ -113,8 +111,7 @@ DTEND;VALUE=DATE:20270518
 SUMMARY:Id-ul-Zuha (bank holiday)
 DESCRIPTION:Bank holiday (NI Act)\, Government of Assam 2027.\nAssamese cal
  endar: 2 Jeth 1434\nNational calendar: 27 Vaishakha 1949 Saka\nSource: GAD
-  notification\, e-file No. 221561/445.\nhttps://assam-holidays.example.com
- /
+  notification\, e-file No. 221561/445.\nhttps://govt-holiday.vercel.app/
 CATEGORIES:Bank holiday (NI Act)
 LOCATION:Assam\, India
 TRANSP:TRANSPARENT
@@ -127,7 +124,7 @@ DTEND;VALUE=DATE:20270816
 SUMMARY:Independence Day (bank holiday)
 DESCRIPTION:Bank holiday (NI Act)\, Government of Assam 2027.\nAssamese cal
  endar: 29 Saon 1434\nNational calendar: 24 Sravana 1949 Saka\nSource: GAD 
- notification\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+ notification\, e-file No. 221561/445.\nhttps://govt-holiday.vercel.app/
 CATEGORIES:Bank holiday (NI Act)
 LOCATION:Assam\, India
 TRANSP:TRANSPARENT
@@ -140,7 +137,7 @@ DTEND;VALUE=DATE:20270903
 SUMMARY:Tirubhav Tithi of Srimanta Sankardeva (bank holiday)
 DESCRIPTION:Bank holiday (NI Act)\, Government of Assam 2027.\nAssamese cal
  endar: 15 Bhada 1434\nNational calendar: 11 Bhadra 1949 Saka\nSource: GAD 
- notification\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+ notification\, e-file No. 221561/445.\nhttps://govt-holiday.vercel.app/
 CATEGORIES:Bank holiday (NI Act)
 LOCATION:Assam\, India
 TRANSP:TRANSPARENT
@@ -153,7 +150,7 @@ DTEND;VALUE=DATE:20271003
 SUMMARY:Birthday of Mahatma Gandhi (bank holiday)
 DESCRIPTION:Bank holiday (NI Act)\, Government of Assam 2027.\nAssamese cal
  endar: 14 Ahin 1434\nNational calendar: 10 Asvina 1949 Saka\nSource: GAD n
- otification\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+ otification\, e-file No. 221561/445.\nhttps://govt-holiday.vercel.app/
 CATEGORIES:Bank holiday (NI Act)
 LOCATION:Assam\, India
 TRANSP:TRANSPARENT
@@ -166,8 +163,8 @@ DTEND;VALUE=DATE:20271010
 SUMMARY:Durga Puja (bank holiday)
 DESCRIPTION:Bank holiday (NI Act)\, Government of Assam 2027.\nAssamese cal
  endar: 19 Ahin 1434\nNational calendar: 15 Asvina 1949 Saka\nSource: GAD n
- otification\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/\
- n3 days\, 7 October 2027 to 9 October 2027.
+ otification\, e-file No. 221561/445.\nhttps://govt-holiday.vercel.app/\n3 
+ days\, 7 October 2027 to 9 October 2027.
 CATEGORIES:Bank holiday (NI Act)
 LOCATION:Assam\, India
 TRANSP:TRANSPARENT
@@ -181,7 +178,7 @@ DTEND;VALUE=DATE:20271011
 SUMMARY:Vijoya Dashomi / Janmotsav of Sri Sri Sankardeva (bank holiday)
 DESCRIPTION:Bank holiday (NI Act)\, Government of Assam 2027.\nAssamese cal
  endar: 22 Ahin 1434\nNational calendar: 18 Asvina 1949 Saka\nSource: GAD n
- otification\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+ otification\, e-file No. 221561/445.\nhttps://govt-holiday.vercel.app/
 CATEGORIES:Bank holiday (NI Act)
 LOCATION:Assam\, India
 TRANSP:TRANSPARENT
@@ -194,7 +191,7 @@ DTEND;VALUE=DATE:20271019
 SUMMARY:Kati Bihu (bank holiday)
 DESCRIPTION:Bank holiday (NI Act)\, Government of Assam 2027.\nAssamese cal
  endar: 30 Ahin 1434\nNational calendar: 26 Asvina 1949 Saka\nSource: GAD n
- otification\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+ otification\, e-file No. 221561/445.\nhttps://govt-holiday.vercel.app/
 CATEGORIES:Bank holiday (NI Act)
 LOCATION:Assam\, India
 TRANSP:TRANSPARENT
@@ -207,7 +204,7 @@ DTEND;VALUE=DATE:20271029
 SUMMARY:Kali Puja & Diwali (bank holiday)
 DESCRIPTION:Bank holiday (NI Act)\, Government of Assam 2027.\nAssamese cal
  endar: 10 Kati 1434\nNational calendar: 6 Kartika 1949 Saka\nSource: GAD n
- otification\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+ otification\, e-file No. 221561/445.\nhttps://govt-holiday.vercel.app/
 CATEGORIES:Bank holiday (NI Act)
 LOCATION:Assam\, India
 TRANSP:TRANSPARENT
@@ -220,7 +217,7 @@ DTEND;VALUE=DATE:20271226
 SUMMARY:Christmas Day (bank holiday)
 DESCRIPTION:Bank holiday (NI Act)\, Government of Assam 2027.\nAssamese cal
  endar: 8 Puh 1434\nNational calendar: 4 Pausha 1949 Saka\nSource: GAD noti
- fication\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+ fication\, e-file No. 221561/445.\nhttps://govt-holiday.vercel.app/
 CATEGORIES:Bank holiday (NI Act)
 LOCATION:Assam\, India
 TRANSP:TRANSPARENT

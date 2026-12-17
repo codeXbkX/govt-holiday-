@@ -3,8 +3,8 @@
   "short_name": "Assam Holidays 2027",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#f3e9d8",
-  "theme_color": "#f3e9d8",
+  "background_color": "#1f5b3a",
+  "theme_color": "#1f5b3a",
   "icons": [
     {
       "src": "favicon.svg",

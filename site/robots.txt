@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://assam-holidays.example.com/sitemap.xml
+Sitemap: https://govt-holiday.vercel.app/sitemap.xml

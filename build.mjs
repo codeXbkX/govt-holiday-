@@ -1,11 +1,11 @@
 // Builds the static site in ./site from data/holidays-2027.json.
-// Usage: SITE_URL=https://your-domain.com node build.mjs
+// Usage: node build.mjs (set SITE_URL to build for a domain other than the Vercel one)
 import { readFileSync, writeFileSync, mkdirSync, copyFileSync, existsSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 
 const ROOT = import.meta.dirname;
 const OUT = join(ROOT, 'site');
-const SITE_URL = (process.env.SITE_URL || 'https://assam-holidays.example.com').replace(/\/$/, '');
+const SITE_URL = (process.env.SITE_URL || 'https://govt-holiday.vercel.app').replace(/\/$/, '');
 const SITE_NAME = 'Assam Holidays 2027';
 const UPDATED = '2026-12-17';
 const DTSTAMP = '20261217T000000Z';
@@ -314,14 +314,17 @@ function yearGrid() {
   }).join('\n');
 }
 
-function calendarRows() {
-  return CALENDARS.map((c, i) => `<tr${i === 0 ? ' class="recommended"' : ''}>
-<th scope="row"><span class="cal-title">${esc(c.title)}</span>${i === 0 ? ' <span class="rec">Recommended</span>' : ''}<span class="cal-blurb">${esc(c.blurb)}</span></th>
-<td><a data-sub="google" data-file="${c.file}" href="${esc(googleSubscribe(c.file))}" target="_blank" rel="noopener">Google Calendar</a></td>
-<td><a data-sub="webcal" data-file="${c.file}" href="${esc(webcal(c.file))}">iPhone and Mac</a></td>
-<td><a data-sub="outlook" data-file="${c.file}" data-name="${esc(c.name)}" href="${esc(outlookSubscribe(c))}" target="_blank" rel="noopener">Outlook</a></td>
-<td><a href="calendars/${c.file}" download>Download .ics</a></td>
-</tr>`).join('\n');
+function calendarTiles() {
+  return CALENDARS.map((c, i) => `<article class="cal-tile${i === 0 ? ' is-rec' : ''}" aria-labelledby="cal-${i}">
+<div class="cal-head"><h3 id="cal-${i}">${esc(c.title)}</h3>${i === 0 ? '<span class="rec">Recommended</span>' : ''}</div>
+<p class="cal-blurb">${esc(c.blurb)}</p>
+<ul class="cal-links">
+<li><a class="${i === 0 ? 'btn btn--primary' : 'chip'}" data-sub="google" data-file="${c.file}" href="${esc(googleSubscribe(c.file))}" target="_blank" rel="noopener">Google Calendar</a></li>
+<li><a class="chip" data-sub="webcal" data-file="${c.file}" href="${esc(webcal(c.file))}">iPhone and Mac</a></li>
+<li><a class="chip" data-sub="outlook" data-file="${c.file}" data-name="${esc(c.name)}" href="${esc(outlookSubscribe(c))}" target="_blank" rel="noopener">Outlook</a></li>
+<li><a class="chip" href="calendars/${c.file}" download>Download .ics</a></li>
+</ul>
+</article>`).join('\n');
 }
 
 const FAQ = [
@@ -403,7 +406,7 @@ const html = `<!doctype html>
 <meta name="description" content="${esc(DESCRIPTION)}">
 <link rel="canonical" href="${SITE_URL}/">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#f3e9d8">
+<meta name="theme-color" content="#1f5b3a">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="${SITE_NAME}">
 <meta property="og:title" content="Assam Government Holiday List ${year}">
@@ -423,7 +426,7 @@ const html = `<!doctype html>
 <link rel="alternate" type="text/calendar" title="Assam Govt Office Holidays ${year}" href="calendars/${CALENDARS[0].file}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500&family=Archivo+Narrow:wght@600&family=Yeseva+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@700;800&family=Manrope:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <script>document.documentElement.classList.add('js')</script>
 ${jsonLd.map(ldScript).join('\n')}
@@ -448,22 +451,28 @@ ${jsonLd.map(ldScript).join('\n')}
 <h1 id="hero-title">Assam Government Holiday List ${year}</h1>
 <p class="lead">Every holiday from the official notification, ready for your calendar.</p>
 <div class="actions">
-<a class="btn" data-sub="google" data-file="${CALENDARS[0].file}" href="${esc(googleSubscribe(CALENDARS[0].file))}" target="_blank" rel="noopener">Add to Google Calendar</a>
-<a class="btn--secondary" href="#calendar">iPhone, Outlook and others</a>
+<a class="btn btn--primary" data-sub="google" data-file="${CALENDARS[0].file}" href="${esc(googleSubscribe(CALENDARS[0].file))}" target="_blank" rel="noopener">Add to Google Calendar</a>
+<a class="btn" href="#calendar">iPhone, Outlook and others</a>
 </div>
 </div>
-<figure class="well next" id="next">
-<div class="next-date"><time id="next-time" datetime="${firstHoliday.date}"><span class="next-d" id="next-d">${dayNum(firstHoliday.date)}</span><span class="next-m" id="next-m">${MONTHS[monthIndex(firstHoliday.date)]}</span></time><span class="next-wd" id="next-wd">${firstHoliday.weekday}</span></div>
-<p class="next-name" id="next-name">${esc(firstHoliday.name)}</p>
-<p class="next-when" id="next-when" role="status">${esc(firstHoliday.assameseFull)}</p>
+<figure class="card next" id="next">
 <figcaption id="next-cap">The first holiday of ${year}</figcaption>
+<time class="next-date" id="next-time" datetime="${firstHoliday.date}"><span class="next-d" id="next-d">${dayNum(firstHoliday.date)}</span><span class="next-m" id="next-m">${MONTHS[monthIndex(firstHoliday.date)]}</span></time>
+<p class="next-name" id="next-name">${esc(firstHoliday.name)}</p>
+<p class="next-meta"><span class="next-wd" id="next-wd">${firstHoliday.weekday}</span><span class="next-when" id="next-when" role="status">${esc(firstHoliday.assameseFull)}</span></p>
+</figure>
+</section>
+
+<section class="tally band--light" aria-labelledby="tally-title">
+<div class="container tally-grid">
+<h2 class="visually-hidden" id="tally-title">${year} in numbers</h2>
+<p class="tally-lead"><span class="figure">${gazetted.length}</span><span class="tally-label">gazetted holidays, when every government office and court in Assam is shut</span></p>
 <dl class="ledger">
-<div><dt>Gazetted holidays</dt><dd>${gazetted.length}</dd></div>
 <div><dt>Restricted, pick any 2</dt><dd>${restricted.length}</dd></div>
 <div><dt>Bank holidays, NI Act</dt><dd>${bank.length - 1}</dd></div>
 <div><dt>2nd and 4th Saturdays</dt><dd>${saturdays.length}</dd></div>
 </dl>
-</figure>
+</div>
 </section>
 
 <section class="holidays container" id="holidays" aria-labelledby="holidays-title">
@@ -478,7 +487,7 @@ ${jsonLd.map(ldScript).join('\n')}
 ${panels()}
 </section>
 
-<section class="year band--ink" id="year" aria-labelledby="year-title">
+<section class="year band--deep" id="year" aria-labelledby="year-title">
 <div class="container">
 <div class="section-head">
 <h2 id="year-title">The year at a glance</h2>
@@ -501,13 +510,9 @@ ${yearGrid()}
 <h2 id="calendar-title">Add to your calendar</h2>
 <p>Subscribe and your phone stays in step if the government revises a date. Download for a one-time copy.</p>
 </div>
-<table class="cals">
-<caption class="visually-hidden">Calendar files and subscribe links</caption>
-<thead><tr><th scope="col">Calendar</th><th scope="col">Subscribe</th><th scope="col"><span class="visually-hidden">Subscribe on Apple</span></th><th scope="col"><span class="visually-hidden">Subscribe in Outlook</span></th><th scope="col">File</th></tr></thead>
-<tbody>
-${calendarRows()}
-</tbody>
-</table>
+<div class="cal-grid">
+${calendarTiles()}
+</div>
 <div class="howto">
 <div>
 <h3>Google Calendar</h3>
@@ -528,7 +533,7 @@ ${calendarRows()}
 </div>
 </section>
 
-<section class="notes band--paper" id="rules" aria-labelledby="rules-title">
+<section class="notes" id="rules" aria-labelledby="rules-title">
 <div class="container notes-grid">
 <h2 id="rules-title">What else the notification says</h2>
 <ol class="clauses">
@@ -599,19 +604,13 @@ writeFileSync(join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 `);
 writeFileSync(join(OUT, 'site.webmanifest'), JSON.stringify({
   name: `Assam Government Holiday List ${year}`, short_name: SITE_NAME, start_url: './', display: 'standalone',
-  background_color: '#f3e9d8', theme_color: '#f3e9d8',
+  background_color: '#1f5b3a', theme_color: '#1f5b3a',
   icons: [{ src: 'favicon.svg', sizes: 'any', type: 'image/svg+xml' }, { src: 'apple-touch-icon.png', sizes: '180x180', type: 'image/png' }],
 }, null, 2));
 
-// Netlify and Cloudflare Pages read _headers; Vercel reads vercel.json.
+// Netlify and Cloudflare Pages read _headers.
 writeFileSync(join(OUT, '_headers'), `/calendars/*\n  Content-Type: text/calendar; charset=utf-8\n  Access-Control-Allow-Origin: *\n  Cache-Control: public, max-age=3600\n`);
-writeFileSync(join(OUT, 'vercel.json'), JSON.stringify({
-  headers: [{ source: '/calendars/(.*)', headers: [
-    { key: 'Content-Type', value: 'text/calendar; charset=utf-8' },
-    { key: 'Access-Control-Allow-Origin', value: '*' },
-    { key: 'Cache-Control', value: 'public, max-age=3600' },
-  ] }],
-}, null, 2));
+// Vercel reads the vercel.json at the repository root.
 
 for (const f of ['styles.css', 'tokens.css', 'base.css', 'app.js', 'favicon.svg', 'og-image.png', 'apple-touch-icon.png']) {
   if (existsSync(join(ROOT, 'src', f))) copyFileSync(join(ROOT, 'src', f), join(OUT, f));

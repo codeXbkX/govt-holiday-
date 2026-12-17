@@ -13,7 +13,7 @@ site/                     the folder you deploy (generated, do not edit)
 
 ## Build
 
-Node 20.11 or later. Set your real domain, because the canonical URL, sitemap, social cards and calendar subscribe links all use it:
+Node 20.11 or later. The site URL defaults to https://govt-holiday.vercel.app. For another domain, set `SITE_URL`, because the canonical URL, sitemap, social cards and calendar subscribe links all use it:
 
 ```sh
 SITE_URL=https://your-domain.com node build.mjs
@@ -32,7 +32,7 @@ The build stops with an error if any date's weekday doesn't match the weekday pr
 Upload the `site/` folder to any static host:
 
 - **Netlify or Cloudflare Pages:** set the publish directory to `site`. `_headers` serves the .ics files as `text/calendar`.
-- **Vercel:** set the output directory to `site`. `vercel.json` sets the same headers.
+- **Vercel:** import the repo; the root `vercel.json` runs the build, publishes `site/` and sets the same headers.
 - **GitHub Pages:** push `site/` to the published branch. GitHub serves .ics files correctly without extra settings.
 
 The site must be on HTTPS for Google Calendar and Outlook to subscribe.
