@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://assam-holidays.example.com/sitemap.xml

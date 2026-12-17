@@ -1,0 +1,4 @@
+node_modules/
+.hallmark/
+.DS_Store
+Thumbs.db

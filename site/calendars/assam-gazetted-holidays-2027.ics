@@ -1,0 +1,449 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assam Holidays 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Assam Gazetted Holidays 2027
+X-WR-CALDESC:The 37 public holidays and the half day\, without Saturdays. S
+ ource: GAD notification\, Government of Assam (e-file No. 221561/445). htt
+ ps://assam-holidays.example.com/
+X-WR-TIMEZONE:Asia/Kolkata
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:20270115-gazetted-magh-bihu-and-tusu-puja@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270117
+SUMMARY:Magh Bihu & Tusu Puja
+DESCRIPTION:Gazetted holiday\, Government of Assam 2027.\nAssamese calendar
+ : 30 Puh 1433\nNational calendar: 25 Pausha 1948 Saka\nSource: GAD notific
+ ation\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/\n2 day
+ s\, 15 January 2027 to 16 January 2027.
+CATEGORIES:Gazetted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270123-gazetted-netaji-s-birthday@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Netaji's Birthday
+DESCRIPTION:Gazetted holiday\, Government of Assam 2027.\nAssamese calendar
+ : 8 Magh 1433\nNational calendar: 3 Magha 1948 Saka\nSource: GAD notificat
+ ion\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Gazetted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270126-gazetted-republic-day-gwthar-bathou-san@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Republic Day / Gwthar Bathou San
+DESCRIPTION:Gazetted holiday\, Government of Assam 2027.\nAssamese calendar
+ : 11 Magh 1433\nNational calendar: 6 Magha 1948 Saka\nSource: GAD notifica
+ tion\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Gazetted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270131-gazetted-me-dam-me-phi@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Me-Dam-Me-Phi
+DESCRIPTION:Gazetted holiday\, Government of Assam 2027.\nAssamese calendar
+ : 16 Magh 1433\nNational calendar: 11 Magha 1948 Saka\nSource: GAD notific
+ ation\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Gazetted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-gazetted-ali-aye-ligang@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Ali Aye Ligang
+DESCRIPTION:Gazetted holiday\, Government of Assam 2027.\nAssamese calendar
+ : 4 Phagun 1433\nNational calendar: 28 Magha 1948 Saka\nSource: GAD notifi
+ cation\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Gazetted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270220-gazetted-bir-chilaray-divas@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Bir Chilaray Divas
+DESCRIPTION:Gazetted holiday\, Government of Assam 2027.\nAssamese calendar
+ : 7 Phagun 1433\nNational calendar: 1 Phalguna 1948 Saka\nSource: GAD noti
+ fication\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Gazetted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270310-gazetted-id-ul-fitr@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Id-ul-Fitr
+DESCRIPTION:Gazetted holiday\, Government of Assam 2027.\nAssamese calendar
+ : 25 Phagun 1433\nNational calendar: 19 Phalguna 1948 Saka\nSource: GAD no
+ tification\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Gazetted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270322-gazetted-dol-jatra@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Dol Jatra
+DESCRIPTION:Gazetted holiday\, Government of Assam 2027.\nAssamese calendar
+ : 7 Chot 1433\nNational calendar: 1 Chaitra 1949 Saka\nSource: GAD notific
+ ation\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Gazetted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270326-gazetted-good-friday@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+DESCRIPTION:Gazetted holiday\, Government of Assam 2027.\nAssamese calendar
+ : 11 Chot 1433\nNational calendar: 5 Chaitra 1949 Saka\nSource: GAD notifi
+ cation\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Gazetted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270414-gazetted-bohag-bihu@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270417
+SUMMARY:Bohag Bihu
+DESCRIPTION:Gazetted holiday\, Government of Assam 2027.\nAssamese calendar
+ : 30 Chot 1433\nNational calendar: 24 Chaitra 1949 Saka\nSource: GAD notif
+ ication\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/\n3 d
+ ays\, 14 April 2027 to 16 April 2027.
+CATEGORIES:Gazetted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270421-gazetted-sati-sadhani-divas@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Sati Sadhani Divas
+DESCRIPTION:Gazetted holiday\, Government of Assam 2027.\nAssamese calendar
+ : 7 Bohag 1434\nNational calendar: 1 Vaishakha 1949 Saka\nSource: GAD noti
+ fication\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Gazetted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270501-gazetted-may-day@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:May Day
+DESCRIPTION:Gazetted holiday\, Government of Assam 2027.\nAssamese calendar
+ : 17 Bohag 1434\nNational calendar: 11 Vaishakha 1949 Saka\nSource: GAD no
+ tification\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Gazetted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270507-gazetted-tithi-of-damodar-deva@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:Tithi of Damodar Deva
+DESCRIPTION:Gazetted holiday\, Government of Assam 2027.\nAssamese calendar
+ : 23 Bohag 1434\nNational calendar: 17 Vaishakha 1949 Saka\nSource: GAD no
+ tification\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Gazetted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270517-gazetted-id-ul-zuha@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Id-ul-Zuha
+DESCRIPTION:Gazetted holiday\, Government of Assam 2027.\nAssamese calendar
+ : 2 Jeth 1434\nNational calendar: 27 Vaishakha 1949 Saka\nSource: GAD noti
+ fication\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Gazetted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270520-gazetted-buddha-purnima@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Buddha Purnima
+DESCRIPTION:Gazetted holiday\, Government of Assam 2027.\nAssamese calendar
+ : 5 Jeth 1434\nNational calendar: 30 Vaishakha 1949 Saka\nSource: GAD noti
+ fication\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Gazetted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270521-gazetted-janmotsav-of-sri-sri-madhabdeva@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:Janmotsav of Sri Sri Madhabdeva
+DESCRIPTION:Gazetted holiday\, Government of Assam 2027.\nAssamese calendar
+ : 6 Jeth 1434\nNational calendar: 31 Vaishakha 1949 Saka\nSource: GAD noti
+ fication\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Gazetted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270815-gazetted-independence-day@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Independence Day
+DESCRIPTION:Gazetted holiday\, Government of Assam 2027.\nAssamese calendar
+ : 29 Saon 1434\nNational calendar: 24 Sravana 1949 Saka\nSource: GAD notif
+ ication\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Gazetted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270822-gazetted-tirubhav-tithi-of-sri-sri-madhabdeva@assam-holidays-2
+ 027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:Tirubhav Tithi of Sri Sri Madhabdeva
+DESCRIPTION:Gazetted holiday\, Government of Assam 2027.\nAssamese calendar
+ : 4 Bhada 1434\nNational calendar: 31 Sravana 1949 Saka\nSource: GAD notif
+ ication\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Gazetted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270825-gazetted-janmastomi@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Janmastomi
+DESCRIPTION:Gazetted holiday\, Government of Assam 2027.\nAssamese calendar
+ : 7 Bhada 1434\nNational calendar: 3 Bhadra 1949 Saka\nSource: GAD notific
+ ation\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Gazetted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270902-gazetted-tirubhav-tithi-of-srimanta-sankardeva@assam-holidays-
+ 2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:Tirubhav Tithi of Srimanta Sankardeva
+DESCRIPTION:Gazetted holiday\, Government of Assam 2027.\nAssamese calendar
+ : 15 Bhada 1434\nNational calendar: 11 Bhadra 1949 Saka\nSource: GAD notif
+ ication\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Gazetted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-gazetted-karam-puja@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Karam Puja
+DESCRIPTION:Gazetted holiday\, Government of Assam 2027.\nAssamese calendar
+ : 24 Bhada 1434\nNational calendar: 20 Bhadra 1949 Saka\nSource: GAD notif
+ ication\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Gazetted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271002-gazetted-birthday-of-mahatma-gandhi@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:Birthday of Mahatma Gandhi
+DESCRIPTION:Gazetted holiday\, Government of Assam 2027.\nAssamese calendar
+ : 14 Ahin 1434\nNational calendar: 10 Asvina 1949 Saka\nSource: GAD notifi
+ cation\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Gazetted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271007-gazetted-durga-puja@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271010
+SUMMARY:Durga Puja
+DESCRIPTION:Gazetted holiday\, Government of Assam 2027.\nAssamese calendar
+ : 19 Ahin 1434\nNational calendar: 15 Asvina 1949 Saka\nSource: GAD notifi
+ cation\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/\n3 da
+ ys\, 7 October 2027 to 9 October 2027.
+CATEGORIES:Gazetted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271010-gazetted-vijoya-dashomi-janmotsav-of-sri-sri-sankardeva@assam-
+ holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:Vijoya Dashomi / Janmotsav of Sri Sri Sankardeva
+DESCRIPTION:Gazetted holiday\, Government of Assam 2027.\nAssamese calendar
+ : 22 Ahin 1434\nNational calendar: 18 Asvina 1949 Saka\nSource: GAD notifi
+ cation\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Gazetted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271015-half-lakshmi-puja@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Lakshmi Puja (half holiday from 1 PM)
+DESCRIPTION:Half holiday\, Government of Assam 2027.\nHalf holiday from 1 P
+ M.\nAssamese calendar: 27 Ahin 1434\nNational calendar: 23 Asvina 1949 Sak
+ a\nSource: GAD notification\, e-file No. 221561/445.\nhttps://assam-holida
+ ys.example.com/
+CATEGORIES:Half holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271018-gazetted-kati-bihu@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:Kati Bihu
+DESCRIPTION:Gazetted holiday\, Government of Assam 2027.\nAssamese calendar
+ : 30 Ahin 1434\nNational calendar: 26 Asvina 1949 Saka\nSource: GAD notifi
+ cation\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Gazetted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271028-gazetted-kali-puja-and-diwali@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Kali Puja & Diwali
+DESCRIPTION:Gazetted holiday\, Government of Assam 2027.\nAssamese calendar
+ : 10 Kati 1434\nNational calendar: 6 Kartika 1949 Saka\nSource: GAD notifi
+ cation\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Gazetted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271031-gazetted-bhatri-dwitiya@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Bhatri Dwitiya
+DESCRIPTION:Gazetted holiday\, Government of Assam 2027.\nAssamese calendar
+ : 13 Kati 1434\nNational calendar: 9 Kartika 1949 Saka\nSource: GAD notifi
+ cation\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Gazetted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271104-gazetted-chhath-puja@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Chhath Puja
+DESCRIPTION:Gazetted holiday\, Government of Assam 2027.\nAssamese calendar
+ : 17 Kati 1434\nNational calendar: 13 Kartika 1949 Saka\nSource: GAD notif
+ ication\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Gazetted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271114-gazetted-guru-nanak-s-birthday@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Guru Nanak's Birthday
+DESCRIPTION:Gazetted holiday\, Government of Assam 2027.\nAssamese calendar
+ : 27 Kati 1434\nNational calendar: 23 Kartika 1949 Saka\nSource: GAD notif
+ ication\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Gazetted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271124-gazetted-lachit-divas@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:Lachit Divas
+DESCRIPTION:Gazetted holiday\, Government of Assam 2027.\nAssamese calendar
+ : 7 Aghun 1434\nNational calendar: 3 Agrahayana 1949 Saka\nSource: GAD not
+ ification\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Gazetted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271202-gazetted-asom-divas-su-ka-pha-divas@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:Asom Divas (Su-ka-Pha Divas)
+DESCRIPTION:Gazetted holiday\, Government of Assam 2027.\nAssamese calendar
+ : 15 Aghun 1434\nNational calendar: 11 Agrahayana 1949 Saka\nSource: GAD n
+ otification\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Gazetted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271225-gazetted-christmas-day@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Gazetted holiday\, Government of Assam 2027.\nAssamese calendar
+ : 8 Puh 1434\nNational calendar: 4 Pausha 1949 Saka\nSource: GAD notificat
+ ion\, e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Gazetted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

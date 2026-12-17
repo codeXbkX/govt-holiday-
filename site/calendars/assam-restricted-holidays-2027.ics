@@ -1,0 +1,571 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assam Holidays 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Assam Restricted Holidays 2027
+X-WR-CALDESC:All 39 optional days. Each employee may take any two. Source: 
+ GAD notification\, Government of Assam (e-file No. 221561/445). https://as
+ sam-holidays.example.com/
+X-WR-TIMEZONE:Asia/Kolkata
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:20270101-restricted-new-year-s-day@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year's Day (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 16 Puh 1433
+ \nNational calendar: 11 Pausha 1948 Saka\nSource: GAD notification\, e-fil
+ e No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-restricted-rongker-karkli@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Rongker Karkli (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 20 Puh 1433
+ \nNational calendar: 15 Pausha 1948 Saka\nSource: GAD notification\, e-fil
+ e No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270114-restricted-uruka-of-magh-bihu@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Uruka of Magh Bihu (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 29 Puh 1433
+ \nNational calendar: 24 Pausha 1948 Saka\nSource: GAD notification\, e-fil
+ e No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270117-restricted-silpi-divas@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Silpi Divas (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 2 Magh 1433
+ \nNational calendar: 27 Pausha 1948 Saka\nSource: GAD notification\, e-fil
+ e No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270124-restricted-shab-e-barat@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Shab-E-Barat (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 9 Magh 1433
+ \nNational calendar: 4 Magha 1948 Saka\nSource: GAD notification\, e-file 
+ No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270127-restricted-busu-dima-festival@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Busu Dima Festival (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 12 Magh 143
+ 3\nNational calendar: 7 Magha 1948 Saka\nSource: GAD notification\, e-file
+  No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270216-restricted-karbi-dehal-kachir-dom@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Karbi-Dehal-Kachir Dom (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 3 Phagun 14
+ 33\nNational calendar: 27 Magha 1948 Saka\nSource: GAD notification\, e-fi
+ le No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270306-restricted-sivaratri@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Sivaratri (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 21 Phagun 1
+ 433\nNational calendar: 15 Phalguna 1948 Saka\nSource: GAD notification\, 
+ e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270307-restricted-lailatur-qadar@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Lailatur Qadar (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 22 Phagun 1
+ 433\nNational calendar: 16 Phalguna 1948 Saka\nSource: GAD notification\, 
+ e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270313-restricted-baha-parab@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Baha Parab (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 28 Phagun 1
+ 433\nNational calendar: 22 Phalguna 1948 Saka\nSource: GAD notification\, 
+ e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270315-restricted-khring-khring-baithow-puja@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Khring Khring Baithow Puja (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 30 Phagun 1
+ 433\nNational calendar: 24 Phalguna 1948 Saka\nSource: GAD notification\, 
+ e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270324-restricted-tora-chira-bihu@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Tora Chira Bihu (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 9 Chot 1433
+ \nNational calendar: 3 Chaitra 1949 Saka\nSource: GAD notification\, e-fil
+ e No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270327-restricted-easter-saturday@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Easter Saturday (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 12 Chot 143
+ 3\nNational calendar: 6 Chaitra 1949 Saka\nSource: GAD notification\, e-fi
+ le No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270418-restricted-birthday-of-gurudev-kalicharan-brahma@assam-holiday
+ s-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Birthday of Gurudev Kalicharan Brahma (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 4 Bohag 143
+ 4\nNational calendar: 28 Chaitra 1949 Saka\nSource: GAD notification\, e-f
+ ile No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270419-restricted-mahabir-jayanti@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Mahabir Jayanti (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 5 Bohag 143
+ 4\nNational calendar: 29 Chaitra 1949 Saka\nSource: GAD notification\, e-f
+ ile No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270421-restricted-deuri-bihu@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Deuri Bihu (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 7 Bohag 143
+ 4\nNational calendar: 1 Vaishakha 1949 Saka\nSource: GAD notification\, e-
+ file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270422-restricted-moran-bihu@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Moran Bihu (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 8 Bohag 143
+ 4\nNational calendar: 2 Vaishakha 1949 Saka\nSource: GAD notification\, e-
+ file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270511-restricted-tithi-of-gopal-dev@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Tithi of Gopal Dev (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 27 Bohag 14
+ 34\nNational calendar: 21 Vaishakha 1949 Saka\nSource: GAD notification\, 
+ e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270520-restricted-sati-radhika-utsav-baikhowa-festival@assam-holidays
+ -2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Sati Radhika Utsav / Baikhowa Festival (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 5 Jeth 1434
+ \nNational calendar: 30 Vaishakha 1949 Saka\nSource: GAD notification\, e-
+ file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270524-restricted-motak-roja-swargadeo-sarbnanda-singha-divas@assam-h
+ olidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:Motak Roja Swargadeo Sarbnanda Singha Divas (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 9 Jeth 1434
+ \nNational calendar: 3 Jaishtha 1949 Saka\nSource: GAD notification\, e-fi
+ le No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270604-restricted-tithi-of-hari-dev@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Tithi of Hari Dev (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 20 Jeth 143
+ 4\nNational calendar: 14 Jaishtha 1949 Saka\nSource: GAD notification\, e-
+ file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270611-restricted-birthday-of-sri-sri-krishnaguru@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Birthday of Sri Sri Krishnaguru (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 27 Jeth 143
+ 4\nNational calendar: 21 Jaishtha 1949 Saka\nSource: GAD notification\, e-
+ file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270620-restricted-death-anniversary-of-bishnu-prasad-rabha@assam-holi
+ days-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Death Anniversary of Bishnu Prasad Rabha (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 4 Ahar 1434
+ \nNational calendar: 30 Jaishtha 1949 Saka\nSource: GAD notification\, e-f
+ ile No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-restricted-hul-divas@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Hul Divas (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 14 Ahar 143
+ 4\nNational calendar: 9 Ashadha 1949 Saka\nSource: GAD notification\, e-fi
+ le No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270705-restricted-rath-yatra@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Rath Yatra (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 19 Ahar 143
+ 4\nNational calendar: 14 Ashadha 1949 Saka\nSource: GAD notification\, e-f
+ ile No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270713-restricted-birthday-of-nepali-poet-bhanu-bhakta-acharya@assam-
+ holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:Birthday of Nepali Poet Bhanu Bhakta Acharya (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 27 Ahar 143
+ 4\nNational calendar: 22 Ashadha 1949 Saka\nSource: GAD notification\, e-f
+ ile No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270813-restricted-death-anniversary-of-bir-tikendrajit@assam-holidays
+ -2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:Death Anniversary of Bir Tikendrajit (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 27 Saon 143
+ 4\nNational calendar: 22 Sravana 1949 Saka\nSource: GAD notification\, e-f
+ ile No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270815-restricted-fateha-e-dwaz-daham@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Fateha-e-Dwaz-Daham (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 29 Saon 143
+ 4\nNational calendar: 24 Sravana 1949 Saka\nSource: GAD notification\, e-f
+ ile No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270905-restricted-nau-khai-festival@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Nau Khai Festival (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 18 Bhada 14
+ 34\nNational calendar: 14 Bhadra 1949 Saka\nSource: GAD notification\, e-f
+ ile No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270916-restricted-birthday-of-sri-sri-thakur-anukul-chandra@assam-hol
+ idays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:Birthday of Sri Sri Thakur Anukul Chandra (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 29 Bhada 14
+ 34\nNational calendar: 25 Bhadra 1949 Saka\nSource: GAD notification\, e-f
+ ile No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271031-restricted-abhirbhab-tithi-of-sri-sri-bhubaneswar-sadhu-thakur
+ -langkhon-festival@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Abhirbhab Tithi of Sri Sri Bhubaneswar Sadhu Thakur / Langkhon Fest
+ ival (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 13 Kati 143
+ 4\nNational calendar: 9 Kartika 1949 Saka\nSource: GAD notification\, e-fi
+ le No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271101-restricted-kuki-chavang-kut@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Kuki Chavang Kut (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 14 Kati 143
+ 4\nNational calendar: 10 Kartika 1949 Saka\nSource: GAD notification\, e-f
+ ile No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271107-restricted-wangala-festival@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:Wangala Festival (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 20 Kati 143
+ 4\nNational calendar: 16 Kartika 1949 Saka\nSource: GAD notification\, e-f
+ ile No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271119-restricted-bir-raghav-moran-divas@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
+SUMMARY:Bir Raghav Moran Divas (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 2 Aghun 143
+ 4\nNational calendar: 28 Kartika 1949 Saka\nSource: GAD notification\, e-f
+ ile No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271124-restricted-death-anniversary-of-guru-teg-bahadur@assam-holiday
+ s-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:Death Anniversary of Guru Teg Bahadur (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 7 Aghun 143
+ 4\nNational calendar: 3 Agrahayana 1949 Saka\nSource: GAD notification\, e
+ -file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271205-restricted-sikpui-ruoi-harvest-festival-of-hmar-community@assa
+ m-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:Sikpui Ruoi (Harvest Festival of Hmar community) (restricted holida
+ y)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 18 Aghun 14
+ 34\nNational calendar: 14 Agrahayana 1949 Saka\nSource: GAD notification\,
+  e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271210-restricted-martyr-s-day@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:Martyr's Day (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 23 Aghun 14
+ 34\nNational calendar: 19 Agrahayana 1949 Saka\nSource: GAD notification\,
+  e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271212-restricted-gaan-ngai@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+SUMMARY:Gaan Ngai (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 25 Aghun 14
+ 34\nNational calendar: 21 Agrahayana 1949 Saka\nSource: GAD notification\,
+  e-file No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271224-restricted-christmas-eve@assam-holidays-2027
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Christmas Eve (restricted holiday)
+DESCRIPTION:Restricted holiday\, Government of Assam 2027.\nEmployees may t
+ ake any 2 restricted holidays in the year.\nAssamese calendar: 7 Puh 1434\
+ nNational calendar: 3 Pausha 1949 Saka\nSource: GAD notification\, e-file 
+ No. 221561/445.\nhttps://assam-holidays.example.com/
+CATEGORIES:Restricted holiday
+LOCATION:Assam\, India
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
