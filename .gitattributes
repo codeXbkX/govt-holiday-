@@ -1,0 +1,3 @@
+# Calendar files need CRLF line endings (RFC 5545); store them byte for byte.
+*.ics -text
+*.csv -text
